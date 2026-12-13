@@ -17,7 +17,7 @@
     "express": "^4.22.3",
     "express-rate-limit": "^7.5.0",
     "firebase": "^13.5.0",
-    "firebase-admin": "^14.6.0",
+    "firebase-admin": "^13.5.0",
     "helmet": "^8.0.0",
     "jsonwebtoken": "^9.0.3"
   },
@@ -29,11 +29,6 @@
       "jose": "4.15.9"
     }
   },
-  "overrides": {
-  "jwks-rsa": {
-    "jose": "4.15.9"
-  }
-},
   "engines": {
     "node": ">=22"
   }
