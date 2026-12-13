@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book a service | Locally</title><link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header"><nav class="nav container">
+    <a class="brand" href="index.html"><span class="brand-mark">L</span> Local<span>ly</span></a>
+    <div class="nav-links"><a href="services.html">Services</a><a data-user-link hidden href="my-bookings.html">My bookings</a><button data-user-link data-logout hidden class="link-button">Log out</button></div>
+  </nav></header>
+  <main class="section container narrow-container">
+    <a class="back-link" href="services.html">← Back to services</a>
+    <div class="form-panel booking-panel">
+      <span class="eyebrow">BOOK A SERVICE</span><h1>Tell us what you need.</h1>
+      <p class="form-intro">Choose a time and add a few details for your booking.</p>
+      <form id="booking-form" class="form-stack">
+        <label>Your name<input name="customerName" type="text" placeholder="Your full name" required></label>
+        <label>Selected service<select name="serviceId" required><option value="">Loading services…</option></select></label>
+        <label>Booking date<input name="bookingDate" type="date" required></label>
+        <label>Preferred time<select name="bookingTime" required><option value="">Choose a time</option><option>09:00 AM</option><option>10:00 AM</option><option>11:00 AM</option><option>12:00 PM</option><option>01:00 PM</option><option>02:00 PM</option><option>03:00 PM</option><option>04:00 PM</option><option>05:00 PM</option></select></label>
+        <label>Service address<textarea name="address" rows="2" maxlength="500" placeholder="Where should the professional visit?" required></textarea></label>
+        <label>Describe the work needed<textarea name="description" rows="4" maxlength="1000" placeholder="Share a few details to help your provider prepare" required></textarea></label>
+        <button type="submit" class="button button-full">Confirm booking</button>
+      </form>
+    </div>
+  </main>
+  <script type="module" src="js/script.js"></script><script type="module" src="js/booking.js"></script>
+</body>
+</html>

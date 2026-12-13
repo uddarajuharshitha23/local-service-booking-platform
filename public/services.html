@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Browse services | Locally</title><link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header"><nav class="nav container">
+    <a class="brand" href="index.html"><span class="brand-mark">L</span> Local<span>ly</span></a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <div class="nav-links"><a href="index.html">Home</a><a class="active" href="services.html">Services</a><a data-user-link hidden href="my-bookings.html">My bookings</a><a data-auth-link href="login.html">Log in</a><a data-auth-link class="button button-small" href="register.html">Get started</a><button data-user-link data-logout hidden class="link-button">Log out</button></div>
+  </nav></header>
+  <main>
+    <section class="page-hero"><div class="container"><span class="eyebrow">LOCAL PROFESSIONALS</span><h1>Find the right help for the job.</h1><p>Browse electricians, plumbers and tutors in your neighbourhood.</p></div></section>
+    <section class="section container">
+      <div class="filter-bar">
+        <label class="search-control"><span aria-hidden="true">⌕</span><input id="service-search" type="search" placeholder="Search services, providers or locations" aria-label="Search services"></label>
+        <label class="select-control"><span class="sr-only">Filter by category</span><select id="category-filter"><option value="">All categories</option><option>Electricians</option><option>Plumbers</option><option>Tutors</option></select></label>
+      </div>
+      <div id="services-list" class="service-grid"></div>
+    </section>
+  </main>
+  <footer class="footer"><div class="container footer-inner"><a class="brand brand-footer" href="index.html"><span class="brand-mark">L</span> Local<span>ly</span></a><span>Local service, made simple.</span><span>© 2026 Locally</span></div></footer>
+  <script type="module" src="js/script.js"></script><script type="module" src="js/services.js"></script>
+</body>
+</html>
