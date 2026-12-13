@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Create account | Locally</title><link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+  <header class="site-header"><nav class="nav container">
+    <a class="brand" href="index.html"><span class="brand-mark">L</span> Local<span>ly</span></a>
+    <div class="nav-links"><a href="services.html">Services</a><a href="login.html">Log in</a></div>
+  </nav></header>
+  <main class="auth-layout container">
+    <aside class="auth-aside image-fallback">
+      <div class="auth-aside-image"><img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&amp;fit=crop&amp;w=1100&amp;q=82" alt="A local service provider meeting a customer" loading="lazy"></div>
+      <span class="eyebrow">YOUR LOCAL SERVICE PARTNER</span><h1>Everyday help, made simple.</h1>
+      <p>Create an account to find and book local service professionals.</p>
+      <div class="auth-perks"><span>✓ Browse local service providers</span><span>✓ Book a convenient time</span><span>✓ Manage your appointments</span></div>
+    </aside>
+    <section class="form-panel">
+      <span class="eyebrow">GET STARTED</span><h2>Create your account</h2>
+      <p class="form-intro">Create a username and password to manage your service bookings.</p>
+      <form id="register-form" class="form-stack">
+        <label>Full name<input name="name" type="text" autocomplete="name" minlength="2" maxlength="100" placeholder="Your full name" required></label>
+        <label>Username<input name="username" type="text" autocomplete="username" placeholder="Choose a username" required></label>
+        <label>Password<input name="password" type="password" autocomplete="new-password" minlength="8" placeholder="At least 8 characters" required></label>
+        <label>Confirm password<input name="confirmPassword" type="password" autocomplete="new-password" placeholder="Enter your password again" required></label>
+        <button class="button button-full" type="submit">Create account</button>
+      </form>
+      <p class="demo-note">No email address is needed. Your password is securely hashed before storage.</p>
+      <p class="form-footer">Already have an account? <a href="login.html">Log in</a></p>
+    </section>
+  </main>
+  <script type="module" src="js/script.js"></script><script type="module" src="js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+.admin-summary {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 34px;
+}
+
+.admin-stat {
+  min-width: 0;
+  padding: 18px;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 3px 12px rgba(15, 23, 42, .025);
+}
+
+.admin-stat span,
+.admin-stat strong {
+  display: block;
+}
+
+.admin-stat span {
+  color: #64748b;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.admin-stat strong {
+  margin-top: 5px;
+  color: #172554;
+  font-family: Manrope, "DM Sans", sans-serif;
+  font-size: 25px;
+}
+
+@media (max-width: 850px) {
+  .admin-summary {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .admin-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

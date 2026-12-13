@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Log in | Locally</title><link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-page">
+  <header class="site-header"><nav class="nav container">
+    <a class="brand" href="index.html"><span class="brand-mark">L</span> Local<span>ly</span></a>
+    <div class="nav-links"><a href="services.html">Services</a><a href="register.html">Create account</a></div>
+  </nav></header>
+  <main class="auth-layout container">
+    <aside class="auth-aside image-fallback">
+      <div class="auth-aside-image"><img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&amp;fit=crop&amp;w=1100&amp;q=82" alt="Local home service professional helping a customer" loading="lazy"></div>
+      <span class="eyebrow">WELCOME BACK</span><h1>Good help is closer than you think.</h1>
+      <p>Sign in to manage your bookings and connect with trusted local professionals.</p>
+      <div class="auth-quote">“A simpler way to get everyday things done.”</div>
+    </aside>
+    <section class="form-panel">
+      <span class="eyebrow">YOUR ACCOUNT</span><h2>Log in</h2>
+      <p class="form-intro">Sign in to manage your service bookings.</p>
+      <form id="login-form" class="form-stack">
+        <label>Username<input name="username" type="text" autocomplete="username" placeholder="Your username" required></label>
+        <label>Password<input name="password" type="password" autocomplete="current-password" placeholder="Your password" required></label>
+        <label class="remember-label"><input name="rememberMe" type="checkbox" checked>Remember me</label>
+        <button class="button button-full" type="submit">Log in</button>
+      </form>
+      <p class="demo-note" id="demo-login-note">Sign in using your username and password.</p>
+      <p class="form-footer" id="admin-login-switch">Administrator? <a href="login.html?admin=1">Admin sign in</a></p>
+      <form id="admin-login-form" class="form-stack" hidden>
+        <label>Administrator email<input name="email" type="email" autocomplete="username" placeholder="Admin account email" required></label>
+        <label>Password<input name="password" type="password" autocomplete="current-password" placeholder="Admin account password" required></label>
+        <button class="button button-full" type="submit">Admin sign in</button>
+      </form>
+      <p class="demo-note" id="admin-login-note" hidden>Only Firebase accounts explicitly provisioned by the project administrator can access the dashboard.</p>
+      <p class="form-footer" id="user-login-switch" hidden><a href="login.html">Return to username login</a></p>
+      <p class="form-footer" id="register-link">New to Locally? <a href="register.html">Create an account</a></p>
+    </section>
+  </main>
+  <script type="module" src="js/script.js"></script><script type="module" src="js/auth.js"></script>
+</body>
+</html>
